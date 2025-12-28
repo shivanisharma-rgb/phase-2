@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f8fc;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Main heading */
+h1 {
+  color: #333;
+  margin-top: 15px;
+}
+
+/* Section headings */
+h2 {
+  color: #2a4d8f;
+}
+
+/* Contact box */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Email link */
+a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Optional card-style box */
+.contact-box {
+  width: 60%;
+  margin: 15px auto;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

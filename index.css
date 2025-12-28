@@ -1,0 +1,39 @@
+/* Page background and font */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #4a90e2;
+  padding: 10px 0;
+}
+
+/* Remove bullets from list */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Make menu items in one line */
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+/* Links style */
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  text-decoration: underline;
+}
